@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Sathya 👋 — Java Full Stack Developer
 
-<!--
-**Sathya2346/Sathya2346** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔭 Currently building full-stack apps with **Java, Spring Boot, MySQL & React**
+🌱 Learning: AI-assisted development (prompt engineering, RAG)
+💼 Open to full-time Java Full Stack Developer roles
+🔗 Portfolio: https://sathya2346.github.io/Portfolio/
 
-Here are some ideas to get you started:
+**Featured projects**
+- 🛒 [StepUp](https://github.com/Sathya2346/stepup) — Spring Boot e-commerce app with Razorpay payments, RBAC, and a typo-tolerant FAQ chatbot
+- 🧑‍💼 [Employee Management System](https://github.com/Sathya2346/employeemanagement) — HR tool with role-based dashboards and automated work-hour tracking
+- 📄 [AI Resume Builder](https://github.com/Sathya2346/resume-builder) — Spring Boot + React app with live PDF generation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech stack:** Java · Spring Boot · REST APIs · MySQL · React · Tailwind CSS · Docker · Git
